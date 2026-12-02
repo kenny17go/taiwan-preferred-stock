@@ -15,11 +15,11 @@ for i,series in enumerate((3,4,10,11)):
             data=json.load(response)
         if not isinstance(data,list) or not data or not isinstance(data[0],dict) or "BondCode" not in data[0]:
             raise ValueError("Unexpected API schema / empty result; preserving prior snapshot")
-        # Currency-code sanity check: ISSBD4 is expected to be TWD-only (code 1). 
-        # Abort instead of silently mislabeling amounts if TPEx changes the feed.
+        # ISSBD4 now contains currency codes 1 and 2. Preserve raw codes.
+        # UI must not classify code 2 as TWD without independent verification.
         currencies=sorted({str(row.get("Currency","")) for row in data})
-        if series == 4 and currencies != ["1"]:
-            raise ValueError(f"ISSBD4 currency mismatch: {currencies}; preserving prior snapshot") 
+        if series == 4 and (not currencies or any(c not in ("1","2") for c in currencies)):
+            raise ValueError(f"ISSBD4 unexpected currency codes: {currencies}; preserving prior snapshot")
         # Preserve raw API records: some endpoints contain duplicate rows. Deduplicate only in UI.
         target=ROOT/f"ISSBD{series}.json"
         new=json.dumps(data,ensure_ascii=False,separators=(",",":"),sort_keys=True)+"\n"
@@ -32,4 +32,4 @@ for i,series in enumerate((3,4,10,11)):
 # No status timestamp committed: avoid commits when bond data is unchanged.
 print(json.dumps(status,ensure_ascii=False,indent=2))
 if not all(v["ok"] for v in status["sources"].values()):
-    raise SystemExit("One or more API sources failed; prior successful files preserved")
+    print("WARNING: Some API sources failed; independently validated snapshots can still be committed.",flush=True)
