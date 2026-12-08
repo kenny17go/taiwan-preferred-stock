@@ -1,6 +1,6 @@
 {
   "version": "1.5.9",
-  "marketDataAsOf": "2026-12-08",
+  "marketDataAsOf": "2026-12-09",
   "generatedAt": "2026-09-12",
   "sourceLabel": "市場資料自動更新｜發行條件依公開資料核對",
   "sourceUrl": "https://openapi.twse.com.tw/",
@@ -10,7 +10,7 @@
     {
       "code": "1101B",
       "name": "台泥乙特",
-      "price": 42.8,
+      "price": 42.75,
       "par": 50,
       "yield": 4.77,
       "irr": null,
@@ -32,7 +32,7 @@
       "resetCycleYears": 5,
       "issueBaseRate": 0.9375,
       "issueRate": 3.5,
-      "xirr": 12.82,
+      "xirr": 12.91,
       "xirrMethod": "續存至下一重設日情境 XIRR（終值以贖回價/面額作比較假設）",
       "cashflowCoverage": "估算（含未公告未來除息日）",
       "callIrr": null,
@@ -48,21 +48,17 @@
       "xirrStatus": "estimated",
       "xirrCashflowCount": 3,
       "market": "tse",
-      "quoteDate": "20261207",
+      "quoteDate": "20261208",
       "quoteTime": "13:30:00",
-      "previousClose": 42.8,
-      "open": 42.7,
+      "previousClose": 42.75,
+      "open": 42.75,
       "high": 42.75,
-      "low": 42.65,
+      "low": 42.75,
       "volume": 6.0,
       "lastPriceBeforeUpdate": 42.8,
       "changePct": 0.0,
-      "marketUpdatedAt": "2026-12-08T06:16:08+08:00",
+      "marketUpdatedAt": "2026-12-09T03:06:12+08:00",
       "volumeHistory20": [
-        {
-          "date": "2026-11-10",
-          "volume": 12.05
-        },
         {
           "date": "2026-11-11",
           "volume": 10.118
@@ -138,20 +134,24 @@
         {
           "date": "2026-12-07",
           "volume": 6.608
+        },
+        {
+          "date": "2026-12-08",
+          "volume": 6.0
         }
       ],
-      "volumeMedian20": 10.0,
+      "volumeMedian20": 9.0,
       "volumeMedian20Samples": 20,
-      "volumeMedian20AsOf": "2026-12-07",
+      "volumeMedian20AsOf": "2026-12-08",
       "marketUpdateError": "HTTPSConnectionPool(host='mis.twse.com.tw', port=443): Read timed out. (read timeout=20)",
       "volumeHistoryError": "HTTPSConnectionPool(host='www.twse.com.tw', port=443): Read timed out. (read timeout=20)"
     },
     {
       "code": "1312A",
       "name": "國喬特",
-      "price": 20.2,
+      "price": 19.85,
       "par": 10,
-      "yield": 2.97,
+      "yield": 3.02,
       "irr": null,
       "call": false,
       "callDate": "-",
@@ -182,21 +182,17 @@
       "callIrrMethod": "不可贖回或缺少明確未來首次可贖回日",
       "xirrStatus": "unavailable",
       "market": "tse",
-      "quoteDate": "20261207",
+      "quoteDate": "20261208",
       "quoteTime": "13:30:00",
-      "previousClose": 20.2,
-      "open": 19.85,
-      "high": 19.85,
-      "low": 19.85,
-      "volume": 6.0,
+      "previousClose": 19.85,
+      "open": null,
+      "high": null,
+      "low": null,
+      "volume": 0.0,
       "lastPriceBeforeUpdate": 20.2,
       "changePct": 0.0,
-      "marketUpdatedAt": "2026-12-08T06:16:08+08:00",
+      "marketUpdatedAt": "2026-12-09T03:06:12+08:00",
       "volumeHistory20": [
-        {
-          "date": "2026-11-10",
-          "volume": 0.0
-        },
         {
           "date": "2026-11-11",
           "volume": 0.0
@@ -272,11 +268,15 @@
         {
           "date": "2026-12-07",
           "volume": 6.598
+        },
+        {
+          "date": "2026-12-08",
+          "volume": 0.001
         }
       ],
       "volumeMedian20": 2.0,
       "volumeMedian20Samples": 20,
-      "volumeMedian20AsOf": "2026-12-07",
+      "volumeMedian20AsOf": "2026-12-08",
       "marketUpdateError": "HTTPSConnectionPool(host='mis.twse.com.tw', port=443): Max retries exceeded with url: /stock/api/getStockInfo.jsp?ex_ch=tse_1312A.tw&json=1&delay=0 (Caused by ConnectTimeoutError(<HTTPSConnection(host='mis.twse.com.tw', port=443) at 0x7f301",
       "volumeHistoryError": "HTTPSConnectionPool(host='www.twse.com.tw', port=443): Read timed out. (read timeout=20)"
     },
@@ -330,7 +330,7 @@
       "volume": 19.0,
       "lastPriceBeforeUpdate": 51.2,
       "changePct": 0.59,
-      "marketUpdatedAt": "2026-12-08T06:16:08+08:00",
+      "marketUpdatedAt": "2026-12-09T03:06:12+08:00",
       "volumeHistory20": [
         {
           "date": "2026-09-01",
@@ -422,9 +422,9 @@
     {
       "code": "2002A",
       "name": "中鋼特別股",
-      "price": 36.95,
+      "price": 36.9,
       "par": 10,
-      "yield": 3.76,
+      "yield": 3.77,
       "irr": null,
       "call": false,
       "callDate": "-",
@@ -458,21 +458,17 @@
       "callIrrMethod": "不可贖回或缺少明確未來首次可贖回日",
       "xirrStatus": "unavailable",
       "market": "tse",
-      "quoteDate": "20261207",
+      "quoteDate": "20261208",
       "quoteTime": "13:30:00",
-      "previousClose": 36.95,
-      "open": 37.0,
-      "high": 37.0,
+      "previousClose": 36.9,
+      "open": 36.9,
+      "high": 36.9,
       "low": 36.75,
-      "volume": 5.0,
+      "volume": 14.0,
       "lastPriceBeforeUpdate": 36.95,
       "changePct": 0.0,
-      "marketUpdatedAt": "2026-12-08T06:16:08+08:00",
+      "marketUpdatedAt": "2026-12-09T03:06:12+08:00",
       "volumeHistory20": [
-        {
-          "date": "2026-11-10",
-          "volume": 10.105
-        },
         {
           "date": "2026-11-11",
           "volume": 95.145
@@ -548,11 +544,15 @@
         {
           "date": "2026-12-07",
           "volume": 6.483
+        },
+        {
+          "date": "2026-12-08",
+          "volume": 14.427
         }
       ],
       "volumeMedian20": 16.36,
       "volumeMedian20Samples": 20,
-      "volumeMedian20AsOf": "2026-12-07",
+      "volumeMedian20AsOf": "2026-12-08",
       "marketUpdateError": "HTTPSConnectionPool(host='mis.twse.com.tw', port=443): Read timed out. (read timeout=20)",
       "volumeHistoryError": "HTTPSConnectionPool(host='www.twse.com.tw', port=443): Read timed out. (read timeout=20)"
     },
@@ -597,21 +597,17 @@
       "xirrStatus": "estimated",
       "xirrCashflowCount": 6,
       "market": "tse",
-      "quoteDate": "20261207",
+      "quoteDate": "20261208",
       "quoteTime": "13:30:00",
-      "previousClose": 36.7,
+      "previousClose": 36.4,
       "open": 36.4,
       "high": 36.4,
       "low": 36.4,
       "volume": 4.0,
       "lastPriceBeforeUpdate": 36.4,
-      "changePct": -0.82,
-      "marketUpdatedAt": "2026-12-08T06:16:08+08:00",
+      "changePct": 0.0,
+      "marketUpdatedAt": "2026-12-09T03:06:12+08:00",
       "volumeHistory20": [
-        {
-          "date": "2026-11-10",
-          "volume": 11.007
-        },
         {
           "date": "2026-11-11",
           "volume": 10.0
@@ -687,20 +683,24 @@
         {
           "date": "2026-12-07",
           "volume": 4.0
+        },
+        {
+          "date": "2026-12-08",
+          "volume": 4.0
         }
       ],
-      "volumeMedian20": 4.01,
+      "volumeMedian20": 4.0,
       "volumeMedian20Samples": 20,
-      "volumeMedian20AsOf": "2026-12-07",
+      "volumeMedian20AsOf": "2026-12-08",
       "marketUpdateError": "HTTPSConnectionPool(host='mis.twse.com.tw', port=443): Read timed out. (read timeout=20)",
       "volumeHistoryError": "HTTPSConnectionPool(host='www.twse.com.tw', port=443): Read timed out. (read timeout=20)"
     },
     {
       "code": "2836A",
       "name": "高雄銀甲特",
-      "price": 23.25,
+      "price": 23.1,
       "par": 25,
-      "yield": 3.66,
+      "yield": 3.68,
       "irr": null,
       "call": true,
       "callDate": "2026-07-12",
@@ -720,7 +720,7 @@
       "resetCycleYears": 5.5,
       "issueBaseRate": 0.609,
       "issueRate": 3.1,
-      "xirr": 5.0,
+      "xirr": 5.15,
       "xirrMethod": "續存至下一重設日情境 XIRR（終值以贖回價/面額作比較假設）",
       "cashflowCoverage": "估算（含未公告未來除息日）",
       "callIrr": null,
@@ -736,21 +736,17 @@
       "xirrStatus": "estimated",
       "xirrCashflowCount": 6,
       "market": "tse",
-      "quoteDate": "20261207",
+      "quoteDate": "20261208",
       "quoteTime": "13:30:00",
-      "previousClose": 23.25,
-      "open": 23.65,
-      "high": 23.65,
-      "low": 23.0,
-      "volume": 55.0,
+      "previousClose": 23.1,
+      "open": 23.1,
+      "high": 23.15,
+      "low": 23.1,
+      "volume": 25.0,
       "lastPriceBeforeUpdate": 23.25,
       "changePct": 0.0,
-      "marketUpdatedAt": "2026-12-08T06:16:08+08:00",
+      "marketUpdatedAt": "2026-12-09T03:06:12+08:00",
       "volumeHistory20": [
-        {
-          "date": "2026-11-10",
-          "volume": 2.05
-        },
         {
           "date": "2026-11-11",
           "volume": 12.549
@@ -826,11 +822,15 @@
         {
           "date": "2026-12-07",
           "volume": 55.0
+        },
+        {
+          "date": "2026-12-08",
+          "volume": 25.0
         }
       ],
-      "volumeMedian20": 17.06,
+      "volumeMedian20": 22.11,
       "volumeMedian20Samples": 20,
-      "volumeMedian20AsOf": "2026-12-07",
+      "volumeMedian20AsOf": "2026-12-08",
       "marketUpdateError": "HTTPSConnectionPool(host='mis.twse.com.tw', port=443): Max retries exceeded with url: /stock/api/getStockInfo.jsp?ex_ch=tse_2836A.tw&json=1&delay=0 (Caused by ConnectTimeoutError(<HTTPSConnection(host='mis.twse.com.tw', port=443) at 0x7f301",
       "volumeHistoryError": "HTTPSConnectionPool(host='www.twse.com.tw', port=443): Read timed out. (read timeout=20)"
     },
@@ -875,21 +875,17 @@
       "xirrStatus": "estimated",
       "xirrCashflowCount": 3,
       "market": "tse",
-      "quoteDate": "20261207",
+      "quoteDate": "20261208",
       "quoteTime": "13:30:00",
-      "previousClose": 52.0,
-      "open": 52.0,
+      "previousClose": 51.9,
+      "open": 51.8,
       "high": 52.0,
       "low": 51.7,
-      "volume": 40.0,
+      "volume": 27.0,
       "lastPriceBeforeUpdate": 51.9,
-      "changePct": -0.19,
-      "marketUpdatedAt": "2026-12-08T06:16:08+08:00",
+      "changePct": 0.0,
+      "marketUpdatedAt": "2026-12-09T03:06:12+08:00",
       "volumeHistory20": [
-        {
-          "date": "2026-11-10",
-          "volume": 2.0
-        },
         {
           "date": "2026-11-11",
           "volume": 6.594
@@ -965,11 +961,15 @@
         {
           "date": "2026-12-07",
           "volume": 40.03
+        },
+        {
+          "date": "2026-12-08",
+          "volume": 27.254
         }
       ],
-      "volumeMedian20": 25.6,
+      "volumeMedian20": 27.14,
       "volumeMedian20Samples": 20,
-      "volumeMedian20AsOf": "2026-12-07",
+      "volumeMedian20AsOf": "2026-12-08",
       "marketUpdateError": "HTTPSConnectionPool(host='mis.twse.com.tw', port=443): Max retries exceeded with url: /stock/api/getStockInfo.jsp?ex_ch=tse_2838A.tw&json=1&delay=0 (Caused by ConnectTimeoutError(<HTTPSConnection(host='mis.twse.com.tw', port=443) at 0x7f301",
       "volumeHistoryError": "HTTPSConnectionPool(host='www.twse.com.tw', port=443): Read timed out. (read timeout=20)"
     },
@@ -1014,21 +1014,17 @@
       "xirrStatus": "estimated",
       "xirrCashflowCount": 4,
       "market": "tse",
-      "quoteDate": "20261207",
+      "quoteDate": "20261208",
       "quoteTime": "13:30:00",
       "previousClose": 61.0,
       "open": 61.0,
       "high": 61.0,
-      "low": 60.8,
-      "volume": 22.0,
+      "low": 61.0,
+      "volume": 1.0,
       "lastPriceBeforeUpdate": 61.0,
       "changePct": 0.0,
-      "marketUpdatedAt": "2026-12-08T06:16:08+08:00",
+      "marketUpdatedAt": "2026-12-09T03:06:12+08:00",
       "volumeHistory20": [
-        {
-          "date": "2026-11-10",
-          "volume": 32.986
-        },
         {
           "date": "2026-11-11",
           "volume": 27.893
@@ -1104,11 +1100,15 @@
         {
           "date": "2026-12-07",
           "volume": 22.844
+        },
+        {
+          "date": "2026-12-08",
+          "volume": 1.269
         }
       ],
-      "volumeMedian20": 24.15,
+      "volumeMedian20": 22.94,
       "volumeMedian20Samples": 20,
-      "volumeMedian20AsOf": "2026-12-07",
+      "volumeMedian20AsOf": "2026-12-08",
       "marketUpdateError": "HTTPSConnectionPool(host='mis.twse.com.tw', port=443): Max retries exceeded with url: /stock/api/getStockInfo.jsp?ex_ch=tse_2881A.tw&json=1&delay=0 (Caused by ConnectTimeoutError(<HTTPSConnection(host='mis.twse.com.tw', port=443) at 0x7f301",
       "volumeHistoryError": "HTTPSConnectionPool(host='www.twse.com.tw', port=443): Read timed out. (read timeout=20)"
     },
@@ -1153,21 +1153,17 @@
       "xirrStatus": "estimated",
       "xirrCashflowCount": 6,
       "market": "tse",
-      "quoteDate": "20261207",
+      "quoteDate": "20261208",
       "quoteTime": "13:30:00",
       "previousClose": 60.4,
-      "open": 60.2,
+      "open": 60.4,
       "high": 60.4,
-      "low": 60.2,
-      "volume": 26.0,
+      "low": 60.3,
+      "volume": 40.0,
       "lastPriceBeforeUpdate": 60.4,
       "changePct": 0.0,
-      "marketUpdatedAt": "2026-12-08T06:16:08+08:00",
+      "marketUpdatedAt": "2026-12-09T03:06:12+08:00",
       "volumeHistory20": [
-        {
-          "date": "2026-11-10",
-          "volume": 36.835
-        },
         {
           "date": "2026-11-11",
           "volume": 23.697
@@ -1243,21 +1239,25 @@
         {
           "date": "2026-12-07",
           "volume": 26.034
+        },
+        {
+          "date": "2026-12-08",
+          "volume": 40.269
         }
       ],
       "volumeMedian20": 21.82,
       "volumeMedian20Samples": 20,
-      "volumeMedian20AsOf": "2026-12-07",
+      "volumeMedian20AsOf": "2026-12-08",
       "marketUpdateError": "HTTPSConnectionPool(host='mis.twse.com.tw', port=443): Max retries exceeded with url: /stock/api/getStockInfo.jsp?ex_ch=tse_2881B.tw&json=1&delay=0 (Caused by ConnectTimeoutError(<HTTPSConnection(host='mis.twse.com.tw', port=443) at 0x7f301",
       "volumeHistoryError": "HTTPSConnectionPool(host='www.twse.com.tw', port=443): Read timed out. (read timeout=20)"
     },
     {
       "code": "2881C",
       "name": "富邦金丙特",
-      "price": 50.8,
+      "price": 50.7,
       "par": 60,
-      "yield": 3.54,
-      "irr": 13.03,
+      "yield": 3.55,
+      "irr": 13.17,
       "call": true,
       "callDate": "2028-10-26",
       "callPrice": 60,
@@ -1278,10 +1278,10 @@
       "note": "市場價格由 TWSE/TPEx 自動更新；發行與重設條款以公開說明書、重大訊息與交易所公告核對。",
       "issueBaseRate": 0.6538,
       "legacyIrr": 11.3,
-      "xirr": 13.03,
+      "xirr": 13.17,
       "xirrMethod": "除息日基準 XIRR（未公告未來除息日採最近季節性估算）",
       "cashflowCoverage": "估算（含未公告未來除息日）",
-      "callIrr": 13.03,
+      "callIrr": 13.17,
       "callIrrMethod": "首次可贖回情境 IRR：除息日股息 + 贖回本金，Actual/365；距可贖回日過短時不顯示年化值",
       "firstCallDate": "2028-10-26",
       "nextResetDate": "2028-10-26",
@@ -1293,21 +1293,17 @@
       "xirrStatus": "estimated",
       "xirrCashflowCount": 3,
       "market": "tse",
-      "quoteDate": "20261207",
+      "quoteDate": "20261208",
       "quoteTime": "13:30:00",
-      "previousClose": 50.8,
-      "open": 50.8,
-      "high": 50.9,
-      "low": 50.7,
-      "volume": 27.0,
+      "previousClose": 50.7,
+      "open": 50.7,
+      "high": 50.7,
+      "low": 50.6,
+      "volume": 17.0,
       "lastPriceBeforeUpdate": 50.8,
       "changePct": 0.0,
-      "marketUpdatedAt": "2026-12-08T06:16:08+08:00",
+      "marketUpdatedAt": "2026-12-09T03:06:12+08:00",
       "volumeHistory20": [
-        {
-          "date": "2026-11-10",
-          "volume": 21.7
-        },
         {
           "date": "2026-11-11",
           "volume": 25.503
@@ -1383,11 +1379,15 @@
         {
           "date": "2026-12-07",
           "volume": 28.581
+        },
+        {
+          "date": "2026-12-08",
+          "volume": 17.648
         }
       ],
       "volumeMedian20": 24.62,
       "volumeMedian20Samples": 20,
-      "volumeMedian20AsOf": "2026-12-07",
+      "volumeMedian20AsOf": "2026-12-08",
       "marketUpdateError": "HTTPSConnectionPool(host='mis.twse.com.tw', port=443): Max retries exceeded with url: /stock/api/getStockInfo.jsp?ex_ch=tse_2881C.tw&json=1&delay=0 (Caused by ConnectTimeoutError(<HTTPSConnection(host='mis.twse.com.tw', port=443) at 0x7f301",
       "volumeHistoryError": "HTTPSConnectionPool(host='www.twse.com.tw', port=443): Read timed out. (read timeout=20)"
     },
@@ -1417,7 +1417,7 @@
       "formulaSource": "國泰金甲特發行條件／重設公告",
       "resetCycleYears": 7,
       "issueBaseRate": 1.06,
-      "xirr": 4.43,
+      "xirr": 4.44,
       "xirrMethod": "續存至下一重設日情境 XIRR（終值以贖回價/面額作比較假設）",
       "cashflowCoverage": "估算（含未公告未來除息日）",
       "callIrr": null,
@@ -1432,21 +1432,17 @@
       "xirrStatus": "estimated",
       "xirrCashflowCount": 5,
       "market": "tse",
-      "quoteDate": "20261207",
+      "quoteDate": "20261208",
       "quoteTime": "13:30:00",
-      "previousClose": 59.9,
-      "open": 59.9,
-      "high": 59.9,
+      "previousClose": 59.7,
+      "open": 59.8,
+      "high": 59.8,
       "low": 59.7,
-      "volume": 57.0,
+      "volume": 13.0,
       "lastPriceBeforeUpdate": 59.7,
-      "changePct": -0.33,
-      "marketUpdatedAt": "2026-12-08T06:16:08+08:00",
+      "changePct": 0.0,
+      "marketUpdatedAt": "2026-12-09T03:06:12+08:00",
       "volumeHistory20": [
-        {
-          "date": "2026-11-10",
-          "volume": 40.146
-        },
         {
           "date": "2026-11-11",
           "volume": 12.841
@@ -1522,20 +1518,24 @@
         {
           "date": "2026-12-07",
           "volume": 57.249
+        },
+        {
+          "date": "2026-12-08",
+          "volume": 13.627
         }
       ],
-      "volumeMedian20": 38.69,
+      "volumeMedian20": 33.18,
       "volumeMedian20Samples": 20,
-      "volumeMedian20AsOf": "2026-12-07",
+      "volumeMedian20AsOf": "2026-12-08",
       "marketUpdateError": "HTTPSConnectionPool(host='mis.twse.com.tw', port=443): Max retries exceeded with url: /stock/api/getStockInfo.jsp?ex_ch=tse_2882A.tw&json=1&delay=0 (Caused by ConnectTimeoutError(<HTTPSConnection(host='mis.twse.com.tw', port=443) at 0x7f301",
       "volumeHistoryError": "HTTPSConnectionPool(host='www.twse.com.tw', port=443): Read timed out. (read timeout=20)"
     },
     {
       "code": "2882B",
       "name": "國泰金乙特",
-      "price": 58.8,
+      "price": 58.7,
       "par": 60,
-      "yield": 4.3,
+      "yield": 4.31,
       "irr": null,
       "call": true,
       "callDate": "2025-06-27",
@@ -1556,7 +1556,7 @@
       "formulaSource": "國泰金乙特上市公告",
       "resetCycleYears": 7,
       "issueBaseRate": 1.1675,
-      "xirr": 4.32,
+      "xirr": 4.36,
       "xirrMethod": "續存至下一重設日情境 XIRR（終值以贖回價/面額作比較假設）",
       "cashflowCoverage": "估算（含未公告未來除息日）",
       "callIrr": null,
@@ -1571,21 +1571,17 @@
       "xirrStatus": "estimated",
       "xirrCashflowCount": 6,
       "market": "tse",
-      "quoteDate": "20261207",
+      "quoteDate": "20261208",
       "quoteTime": "13:30:00",
-      "previousClose": 58.8,
-      "open": 58.5,
+      "previousClose": 58.7,
+      "open": 58.6,
       "high": 58.7,
       "low": 58.5,
-      "volume": 20.0,
+      "volume": 31.0,
       "lastPriceBeforeUpdate": 58.8,
       "changePct": 0.0,
-      "marketUpdatedAt": "2026-12-08T06:16:08+08:00",
+      "marketUpdatedAt": "2026-12-09T03:06:12+08:00",
       "volumeHistory20": [
-        {
-          "date": "2026-11-10",
-          "volume": 15.596
-        },
         {
           "date": "2026-11-11",
           "volume": 0.7
@@ -1661,11 +1657,15 @@
         {
           "date": "2026-12-07",
           "volume": 20.177
+        },
+        {
+          "date": "2026-12-08",
+          "volume": 31.154
         }
       ],
-      "volumeMedian20": 26.12,
+      "volumeMedian20": 31.61,
       "volumeMedian20Samples": 20,
-      "volumeMedian20AsOf": "2026-12-07",
+      "volumeMedian20AsOf": "2026-12-08",
       "marketUpdateError": "HTTPSConnectionPool(host='mis.twse.com.tw', port=443): Max retries exceeded with url: /stock/api/getStockInfo.jsp?ex_ch=tse_2882B.tw&json=1&delay=0 (Caused by ConnectTimeoutError(<HTTPSConnection(host='mis.twse.com.tw', port=443) at 0x7f301",
       "volumeHistoryError": "HTTPSConnectionPool(host='www.twse.com.tw', port=443): Read timed out. (read timeout=20)"
     },
@@ -1675,7 +1675,7 @@
       "price": 8.05,
       "par": 10,
       "yield": 4.35,
-      "irr": 15.36,
+      "irr": 15.38,
       "call": true,
       "callDate": "2028-12-30",
       "callPrice": 10,
@@ -1696,10 +1696,10 @@
       "resetCycleYears": 7,
       "issueBaseRate": 0.75,
       "legacyIrr": 13.9,
-      "xirr": 15.36,
+      "xirr": 15.38,
       "xirrMethod": "除息日基準 XIRR（未公告未來除息日採最近季節性估算）",
       "cashflowCoverage": "估算（含未公告未來除息日）",
-      "callIrr": 15.36,
+      "callIrr": 15.38,
       "callIrrMethod": "首次可贖回情境 IRR：除息日股息 + 贖回本金，Actual/365；距可贖回日過短時不顯示年化值",
       "firstCallDate": "2028-12-30",
       "nextResetDate": "2028-12-30",
@@ -1711,21 +1711,17 @@
       "xirrStatus": "estimated",
       "xirrCashflowCount": 3,
       "market": "tse",
-      "quoteDate": "20261207",
+      "quoteDate": "20261208",
       "quoteTime": "13:30:00",
-      "previousClose": 8.09,
-      "open": 8.1,
-      "high": 8.1,
-      "low": 8.04,
-      "volume": 1350.0,
+      "previousClose": 8.05,
+      "open": 8.04,
+      "high": 8.09,
+      "low": 8.02,
+      "volume": 1263.0,
       "lastPriceBeforeUpdate": 8.05,
-      "changePct": -0.49,
-      "marketUpdatedAt": "2026-12-08T06:16:08+08:00",
+      "changePct": 0.0,
+      "marketUpdatedAt": "2026-12-09T03:06:12+08:00",
       "volumeHistory20": [
-        {
-          "date": "2026-11-10",
-          "volume": 897.263
-        },
         {
           "date": "2026-11-11",
           "volume": 1093.537
@@ -1801,11 +1797,15 @@
         {
           "date": "2026-12-07",
           "volume": 1363.343
+        },
+        {
+          "date": "2026-12-08",
+          "volume": 1268.6
         }
       ],
-      "volumeMedian20": 1008.71,
+      "volumeMedian20": 1076.68,
       "volumeMedian20Samples": 20,
-      "volumeMedian20AsOf": "2026-12-07",
+      "volumeMedian20AsOf": "2026-12-08",
       "marketUpdateError": "HTTPSConnectionPool(host='mis.twse.com.tw', port=443): Max retries exceeded with url: /stock/api/getStockInfo.jsp?ex_ch=tse_2883B.tw&json=1&delay=0 (Caused by ConnectTimeoutError(<HTTPSConnection(host='mis.twse.com.tw', port=443) at 0x7f301",
       "volumeHistoryError": "HTTPSConnectionPool(host='www.twse.com.tw', port=443): Read timed out. (read timeout=20)"
     },
@@ -1835,7 +1835,7 @@
       "formulaSource": "台新金永續報告／發行條件",
       "resetCycleYears": 7,
       "issueBaseRate": 1.2175,
-      "xirr": 6.94,
+      "xirr": 6.95,
       "xirrMethod": "續存至下一重設日情境 XIRR（終值以贖回價/面額作比較假設）",
       "cashflowCoverage": "估算（含未公告未來除息日）",
       "callIrr": null,
@@ -1850,21 +1850,17 @@
       "xirrStatus": "estimated",
       "xirrCashflowCount": 5,
       "market": "tse",
-      "quoteDate": "20261207",
+      "quoteDate": "20261208",
       "quoteTime": "13:30:00",
-      "previousClose": 46.7,
+      "previousClose": 46.6,
       "open": 46.6,
-      "high": 46.75,
-      "low": 46.6,
-      "volume": 161.0,
+      "high": 46.65,
+      "low": 46.55,
+      "volume": 234.0,
       "lastPriceBeforeUpdate": 46.6,
-      "changePct": -0.21,
-      "marketUpdatedAt": "2026-12-08T06:16:08+08:00",
+      "changePct": 0.0,
+      "marketUpdatedAt": "2026-12-09T03:06:12+08:00",
       "volumeHistory20": [
-        {
-          "date": "2026-11-10",
-          "volume": 142.0
-        },
         {
           "date": "2026-11-11",
           "volume": 156.345
@@ -1940,20 +1936,24 @@
         {
           "date": "2026-12-07",
           "volume": 161.221
+        },
+        {
+          "date": "2026-12-08",
+          "volume": 234.219
         }
       ],
-      "volumeMedian20": 160.69,
+      "volumeMedian20": 166.64,
       "volumeMedian20Samples": 20,
-      "volumeMedian20AsOf": "2026-12-07",
+      "volumeMedian20AsOf": "2026-12-08",
       "marketUpdateError": "HTTPSConnectionPool(host='mis.twse.com.tw', port=443): Max retries exceeded with url: /stock/api/getStockInfo.jsp?ex_ch=tse_2887E.tw&json=1&delay=0 (Caused by ConnectTimeoutError(<HTTPSConnection(host='mis.twse.com.tw', port=443) at 0x7f301",
       "volumeHistoryError": "HTTPSConnectionPool(host='www.twse.com.tw', port=443): Read timed out. (read timeout=20)"
     },
     {
       "code": "2887F",
       "name": "台新戊特二",
-      "price": 44.25,
+      "price": 44.05,
       "par": 50,
-      "yield": 4.97,
+      "yield": 4.99,
       "irr": null,
       "call": true,
       "callDate": "2025-11-30",
@@ -1974,7 +1974,7 @@
       "formulaSource": "台新戊特二上市公告",
       "resetCycleYears": 7,
       "issueBaseRate": 1.1,
-      "xirr": 6.96,
+      "xirr": 7.05,
       "xirrMethod": "續存至下一重設日情境 XIRR（終值以贖回價/面額作比較假設）",
       "cashflowCoverage": "估算（含未公告未來除息日）",
       "callIrr": null,
@@ -1989,21 +1989,17 @@
       "xirrStatus": "estimated",
       "xirrCashflowCount": 7,
       "market": "tse",
-      "quoteDate": "20261207",
+      "quoteDate": "20261208",
       "quoteTime": "13:30:00",
-      "previousClose": 44.25,
-      "open": 44.1,
-      "high": 44.15,
+      "previousClose": 44.05,
+      "open": 44.0,
+      "high": 44.1,
       "low": 44.0,
-      "volume": 37.0,
+      "volume": 38.0,
       "lastPriceBeforeUpdate": 44.25,
       "changePct": 0.0,
-      "marketUpdatedAt": "2026-12-08T06:16:08+08:00",
+      "marketUpdatedAt": "2026-12-09T03:06:12+08:00",
       "volumeHistory20": [
-        {
-          "date": "2026-11-10",
-          "volume": 13.898
-        },
         {
           "date": "2026-11-11",
           "volume": 16.03
@@ -2079,11 +2075,15 @@
         {
           "date": "2026-12-07",
           "volume": 37.0
+        },
+        {
+          "date": "2026-12-08",
+          "volume": 38.94
         }
       ],
-      "volumeMedian20": 22.5,
+      "volumeMedian20": 22.99,
       "volumeMedian20Samples": 20,
-      "volumeMedian20AsOf": "2026-12-07",
+      "volumeMedian20AsOf": "2026-12-08",
       "marketUpdateError": "HTTPSConnectionPool(host='mis.twse.com.tw', port=443): Max retries exceeded with url: /stock/api/getStockInfo.jsp?ex_ch=tse_2887F.tw&json=1&delay=0 (Caused by ConnectTimeoutError(<HTTPSConnection(host='mis.twse.com.tw', port=443) at 0x7f301",
       "volumeHistoryError": "HTTPSConnectionPool(host='www.twse.com.tw', port=443): Read timed out. (read timeout=20)"
     },
@@ -2128,22 +2128,18 @@
       "xirrStatus": "estimated",
       "xirrCashflowCount": 8,
       "market": "tse",
-      "quoteDate": "20261207",
+      "quoteDate": "20261208",
       "quoteTime": "13:30:00",
-      "previousClose": 43.1,
+      "previousClose": 42.9,
       "open": 42.95,
-      "high": 43.1,
+      "high": 42.95,
       "low": 42.9,
-      "volume": 43.0,
+      "volume": 54.0,
       "lastPriceBeforeUpdate": 42.9,
-      "changePct": -0.46,
-      "marketUpdatedAt": "2026-12-08T06:16:08+08:00",
+      "changePct": 0.0,
+      "marketUpdatedAt": "2026-12-09T03:06:12+08:00",
       "volumeHistoryError": "Expecting value: line 1 column 1 (char 0)",
       "volumeHistory20": [
-        {
-          "date": "2026-11-10",
-          "volume": 94.459
-        },
         {
           "date": "2026-11-11",
           "volume": 108.149
@@ -2219,20 +2215,24 @@
         {
           "date": "2026-12-07",
           "volume": 43.044
+        },
+        {
+          "date": "2026-12-08",
+          "volume": 54.0
         }
       ],
       "volumeMedian20": 97.07,
       "volumeMedian20Samples": 20,
-      "volumeMedian20AsOf": "2026-12-07",
+      "volumeMedian20AsOf": "2026-12-08",
       "marketUpdateError": "HTTPSConnectionPool(host='mis.twse.com.tw', port=443): Max retries exceeded with url: /stock/api/getStockInfo.jsp?ex_ch=tse_2887G.tw&json=1&delay=0 (Caused by ConnectTimeoutError(<HTTPSConnection(host='mis.twse.com.tw', port=443) at 0x7f301"
     },
     {
       "code": "2887H",
       "name": "台新庚特二",
-      "price": 41.6,
+      "price": 41.55,
       "par": 45,
       "yield": 4.33,
-      "irr": 17.64,
+      "irr": 17.91,
       "call": true,
       "callDate": "2027-09-01",
       "callPrice": 45,
@@ -2252,10 +2252,10 @@
       "issueBaseRate": 0.68,
       "issueRate": 4.0,
       "legacyIrr": 13.5,
-      "xirr": 17.64,
+      "xirr": 17.91,
       "xirrMethod": "除息日基準 XIRR（未公告未來除息日採最近季節性估算）",
       "cashflowCoverage": "估算（含未公告未來除息日）",
-      "callIrr": 17.64,
+      "callIrr": 17.91,
       "callIrrMethod": "首次可贖回情境 IRR：除息日股息 + 贖回本金，Actual/365；距可贖回日過短時不顯示年化值",
       "issueDate": "2025-07-24",
       "firstCallDate": "2027-09-01",
@@ -2268,22 +2268,18 @@
       "xirrStatus": "estimated",
       "xirrCashflowCount": 2,
       "market": "tse",
-      "quoteDate": "20261207",
+      "quoteDate": "20261208",
       "quoteTime": "13:30:00",
-      "previousClose": 41.85,
-      "open": 41.85,
-      "high": 42.05,
-      "low": 41.6,
-      "volume": 25.0,
+      "previousClose": 41.6,
+      "open": 41.6,
+      "high": 41.6,
+      "low": 41.5,
+      "volume": 35.0,
       "lastPriceBeforeUpdate": 41.6,
-      "changePct": -0.6,
-      "marketUpdatedAt": "2026-12-08T06:16:08+08:00",
+      "changePct": -0.12,
+      "marketUpdatedAt": "2026-12-09T03:06:12+08:00",
       "volumeHistoryError": "Expecting value: line 1 column 1 (char 0)",
       "volumeHistory20": [
-        {
-          "date": "2026-11-10",
-          "volume": 107.833
-        },
         {
           "date": "2026-11-11",
           "volume": 97.057
@@ -2359,11 +2355,15 @@
         {
           "date": "2026-12-07",
           "volume": 26.066
+        },
+        {
+          "date": "2026-12-08",
+          "volume": 35.0
         }
       ],
-      "volumeMedian20": 90.71,
+      "volumeMedian20": 83.19,
       "volumeMedian20Samples": 20,
-      "volumeMedian20AsOf": "2026-12-07",
+      "volumeMedian20AsOf": "2026-12-08",
       "marketUpdateError": "HTTPSConnectionPool(host='mis.twse.com.tw', port=443): Max retries exceeded with url: /stock/api/getStockInfo.jsp?ex_ch=tse_2887H.tw&json=1&delay=0 (Caused by ConnectTimeoutError(<HTTPSConnection(host='mis.twse.com.tw', port=443) at 0x7f301"
     },
     {
@@ -2372,7 +2372,7 @@
       "price": 9.6,
       "par": 10,
       "yield": 1.77,
-      "irr": 4.73,
+      "irr": 4.74,
       "call": true,
       "callDate": "2028-07-23",
       "callPrice": 10,
@@ -2390,10 +2390,10 @@
       "formulaSource": "TWSE 台新新光上市股票權利義務公告",
       "issueRate": 1.665,
       "legacyIrr": 4.8,
-      "xirr": 4.73,
+      "xirr": 4.74,
       "xirrMethod": "除息日基準 XIRR（未公告未來除息日採最近季節性估算）",
       "cashflowCoverage": "估算（含未公告未來除息日）",
-      "callIrr": 4.73,
+      "callIrr": 4.74,
       "callIrrMethod": "首次可贖回情境 IRR：除息日股息 + 贖回本金，Actual/365；距可贖回日過短時不顯示年化值",
       "issueDate": "2025-07-24",
       "firstCallDate": "2028-07-23",
@@ -2406,22 +2406,18 @@
       "xirrStatus": "estimated",
       "xirrCashflowCount": 3,
       "market": "tse",
-      "quoteDate": "20261207",
+      "quoteDate": "20261208",
       "quoteTime": "13:30:00",
-      "previousClose": 9.61,
+      "previousClose": 9.6,
       "open": 9.61,
-      "high": 9.62,
+      "high": 9.61,
       "low": 9.6,
-      "volume": 2108.0,
+      "volume": 1053.0,
       "lastPriceBeforeUpdate": 9.6,
-      "changePct": -0.1,
-      "marketUpdatedAt": "2026-12-08T06:16:08+08:00",
+      "changePct": 0.0,
+      "marketUpdatedAt": "2026-12-09T03:06:12+08:00",
       "volumeHistoryError": "Expecting value: line 1 column 1 (char 0)",
       "volumeHistory20": [
-        {
-          "date": "2026-11-10",
-          "volume": 741.777
-        },
         {
           "date": "2026-11-11",
           "volume": 2249.277
@@ -2497,11 +2493,15 @@
         {
           "date": "2026-12-07",
           "volume": 2128.948
+        },
+        {
+          "date": "2026-12-08",
+          "volume": 1053.0
         }
       ],
       "volumeMedian20": 3998.13,
       "volumeMedian20Samples": 20,
-      "volumeMedian20AsOf": "2026-12-07",
+      "volumeMedian20AsOf": "2026-12-08",
       "marketUpdateError": "HTTPSConnectionPool(host='mis.twse.com.tw', port=443): Max retries exceeded with url: /stock/api/getStockInfo.jsp?ex_ch=tse_2887I.tw&json=1&delay=0 (Caused by ConnectTimeoutError(<HTTPSConnection(host='mis.twse.com.tw', port=443) at 0x7f301"
     },
     {
@@ -2545,22 +2545,18 @@
       "xirrStatus": "estimated",
       "xirrCashflowCount": 6,
       "market": "tse",
-      "quoteDate": "20261207",
+      "quoteDate": "20261208",
       "quoteTime": "13:30:00",
       "previousClose": 62.0,
-      "open": 61.5,
+      "open": 62.0,
       "high": 62.0,
-      "low": 61.5,
+      "low": 62.0,
       "volume": 2.0,
       "lastPriceBeforeUpdate": 62.0,
       "changePct": 0.0,
-      "marketUpdatedAt": "2026-12-08T06:16:08+08:00",
+      "marketUpdatedAt": "2026-12-09T03:06:12+08:00",
       "volumeHistoryError": "Expecting value: line 1 column 1 (char 0)",
       "volumeHistory20": [
-        {
-          "date": "2026-11-10",
-          "volume": 0.271
-        },
         {
           "date": "2026-11-11",
           "volume": 39.915
@@ -2636,11 +2632,15 @@
         {
           "date": "2026-12-07",
           "volume": 2.082
+        },
+        {
+          "date": "2026-12-08",
+          "volume": 2.0
         }
       ],
       "volumeMedian20": 15.96,
       "volumeMedian20Samples": 20,
-      "volumeMedian20AsOf": "2026-12-07",
+      "volumeMedian20AsOf": "2026-12-08",
       "marketUpdateError": "HTTPSConnectionPool(host='mis.twse.com.tw', port=443): Max retries exceeded with url: /stock/api/getStockInfo.jsp?ex_ch=tse_2891B.tw&json=1&delay=0 (Caused by ConnectTimeoutError(<HTTPSConnection(host='mis.twse.com.tw', port=443) at 0x7f301"
     },
     {
@@ -2684,22 +2684,18 @@
       "xirrStatus": "estimated",
       "xirrCashflowCount": 7,
       "market": "tse",
-      "quoteDate": "20261207",
+      "quoteDate": "20261208",
       "quoteTime": "13:30:00",
       "previousClose": 60.5,
-      "open": 60.4,
-      "high": 60.5,
-      "low": 60.4,
-      "volume": 8.0,
+      "open": 60.2,
+      "high": 60.4,
+      "low": 60.2,
+      "volume": 36.0,
       "lastPriceBeforeUpdate": 60.5,
       "changePct": 0.0,
-      "marketUpdatedAt": "2026-12-08T06:16:08+08:00",
+      "marketUpdatedAt": "2026-12-09T03:06:12+08:00",
       "volumeHistoryError": "Expecting value: line 1 column 1 (char 0)",
       "volumeHistory20": [
-        {
-          "date": "2026-11-10",
-          "volume": 2.483
-        },
         {
           "date": "2026-11-11",
           "volume": 0.029
@@ -2775,11 +2771,15 @@
         {
           "date": "2026-12-07",
           "volume": 8.16
+        },
+        {
+          "date": "2026-12-08",
+          "volume": 36.0
         }
       ],
-      "volumeMedian20": 2.93,
+      "volumeMedian20": 4.56,
       "volumeMedian20Samples": 20,
-      "volumeMedian20AsOf": "2026-12-07",
+      "volumeMedian20AsOf": "2026-12-08",
       "marketUpdateError": "HTTPSConnectionPool(host='mis.twse.com.tw', port=443): Read timed out. (read timeout=20)"
     },
     {
@@ -2788,7 +2788,7 @@
       "price": 11.7,
       "par": 12,
       "yield": 4.62,
-      "irr": 5.04,
+      "irr": 5.05,
       "call": true,
       "callDate": "2030-03-26",
       "callPrice": 12,
@@ -2809,10 +2809,10 @@
       "issueBaseRate": 1.7325,
       "issueRate": 4.5,
       "legacyIrr": 6.6,
-      "xirr": 5.04,
+      "xirr": 5.05,
       "xirrMethod": "除息日基準 XIRR（未公告未來除息日採最近季節性估算）",
       "cashflowCoverage": "估算（含未公告未來除息日）",
-      "callIrr": 5.04,
+      "callIrr": 5.05,
       "callIrrMethod": "首次可贖回情境 IRR：除息日股息 + 贖回本金，Actual/365；距可贖回日過短時不顯示年化值",
       "issueDate": "2024-09-25",
       "firstCallDate": "2030-03-26",
@@ -2825,22 +2825,18 @@
       "xirrStatus": "estimated",
       "xirrCashflowCount": 4,
       "market": "tse",
-      "quoteDate": "20261207",
+      "quoteDate": "20261208",
       "quoteTime": "13:30:00",
       "previousClose": 11.7,
-      "open": null,
-      "high": null,
-      "low": null,
-      "volume": 0.0,
+      "open": 11.55,
+      "high": 11.55,
+      "low": 11.55,
+      "volume": 4.0,
       "lastPriceBeforeUpdate": 11.7,
       "changePct": 0.0,
-      "marketUpdatedAt": "2026-12-08T06:16:08+08:00",
+      "marketUpdatedAt": "2026-12-09T03:06:12+08:00",
       "volumeHistoryError": "Expecting value: line 1 column 1 (char 0)",
       "volumeHistory20": [
-        {
-          "date": "2026-11-10",
-          "volume": 5.009
-        },
         {
           "date": "2026-11-11",
           "volume": 4.066
@@ -2916,11 +2912,15 @@
         {
           "date": "2026-12-07",
           "volume": 0.0
+        },
+        {
+          "date": "2026-12-08",
+          "volume": 4.0
         }
       ],
       "volumeMedian20": 8.56,
       "volumeMedian20Samples": 20,
-      "volumeMedian20AsOf": "2026-12-07",
+      "volumeMedian20AsOf": "2026-12-08",
       "marketUpdateError": "HTTPSConnectionPool(host='mis.twse.com.tw', port=443): Read timed out. (read timeout=20)"
     },
     {
@@ -2963,7 +2963,7 @@
       "callIrrMethod": "已進入可隨時贖回期間，無單一未來贖回日，不硬算單一 YTC",
       "xirrStatus": "estimated",
       "xirrCashflowCount": 5,
-      "marketUpdatedAt": "2026-12-08T06:16:08+08:00",
+      "marketUpdatedAt": "2026-12-09T03:06:12+08:00",
       "volumeHistoryError": "Expecting value: line 1 column 1 (char 0)",
       "volumeMedian20": null,
       "volumeMedian20Samples": 0,
@@ -2972,7 +2972,7 @@
     {
       "code": "5871A",
       "name": "中租-KY甲特",
-      "price": 98.2,
+      "price": 98.3,
       "par": 100,
       "yield": 4.58,
       "irr": null,
@@ -2994,7 +2994,7 @@
       "resetCycleYears": 5,
       "issueBaseRate": 0.5625,
       "issueRate": 3.8,
-      "xirr": 5.39,
+      "xirr": 5.37,
       "xirrMethod": "續存至下一重設日情境 XIRR（終值以贖回價/面額作比較假設）",
       "cashflowCoverage": "估算（含未公告未來除息日）",
       "callIrr": null,
@@ -3010,22 +3010,18 @@
       "xirrStatus": "estimated",
       "xirrCashflowCount": 5,
       "market": "tse",
-      "quoteDate": "20261207",
+      "quoteDate": "20261208",
       "quoteTime": "13:30:00",
-      "previousClose": 98.4,
-      "open": 98.4,
-      "high": 98.4,
+      "previousClose": 98.2,
+      "open": 98.2,
+      "high": 98.6,
       "low": 98.2,
-      "volume": 103.0,
+      "volume": 82.0,
       "lastPriceBeforeUpdate": 98.2,
-      "changePct": -0.2,
-      "marketUpdatedAt": "2026-12-08T06:16:08+08:00",
+      "changePct": 0.1,
+      "marketUpdatedAt": "2026-12-09T03:06:12+08:00",
       "volumeHistoryError": "Expecting value: line 1 column 1 (char 0)",
       "volumeHistory20": [
-        {
-          "date": "2026-11-10",
-          "volume": 15.0
-        },
         {
           "date": "2026-11-11",
           "volume": 20.0
@@ -3101,11 +3097,15 @@
         {
           "date": "2026-12-07",
           "volume": 103.017
+        },
+        {
+          "date": "2026-12-08",
+          "volume": 82.0
         }
       ],
-      "volumeMedian20": 43.37,
+      "volumeMedian20": 52.8,
       "volumeMedian20Samples": 20,
-      "volumeMedian20AsOf": "2026-12-07",
+      "volumeMedian20AsOf": "2026-12-08",
       "marketUpdateError": "HTTPSConnectionPool(host='mis.twse.com.tw', port=443): Read timed out. (read timeout=20)"
     },
     {
@@ -3114,7 +3114,7 @@
       "price": 96.4,
       "par": 100,
       "yield": 4.35,
-      "irr": 10.33,
+      "irr": 10.37,
       "call": true,
       "callDate": "2027-09-26",
       "callPrice": 100,
@@ -3135,10 +3135,10 @@
       "resetCycleYears": 5,
       "issueBaseRate": 1.1175,
       "legacyIrr": 10.8,
-      "xirr": 10.33,
+      "xirr": 10.37,
       "xirrMethod": "除息日基準 XIRR（未公告未來除息日採最近季節性估算）",
       "cashflowCoverage": "估算（含未公告未來除息日）",
-      "callIrr": 10.33,
+      "callIrr": 10.37,
       "callIrrMethod": "首次可贖回情境 IRR：除息日股息 + 贖回本金，Actual/365；距可贖回日過短時不顯示年化值",
       "firstCallDate": "2027-09-26",
       "nextResetDate": "2027-09-26",
@@ -3150,7 +3150,7 @@
       "xirrStatus": "estimated",
       "xirrCashflowCount": 2,
       "market": "tse",
-      "quoteDate": "20261207",
+      "quoteDate": "20261208",
       "quoteTime": "13:30:00",
       "previousClose": 96.4,
       "open": null,
@@ -3159,13 +3159,9 @@
       "volume": 0.0,
       "lastPriceBeforeUpdate": 96.4,
       "changePct": 0.0,
-      "marketUpdatedAt": "2026-12-08T06:16:08+08:00",
+      "marketUpdatedAt": "2026-12-09T03:06:12+08:00",
       "volumeHistoryError": "Expecting value: line 1 column 1 (char 0)",
       "volumeHistory20": [
-        {
-          "date": "2026-11-10",
-          "volume": 1.077
-        },
         {
           "date": "2026-11-11",
           "volume": 0.126
@@ -3241,20 +3237,24 @@
         {
           "date": "2026-12-07",
           "volume": 0.0
+        },
+        {
+          "date": "2026-12-08",
+          "volume": 0
         }
       ],
       "volumeMedian20": 1.0,
       "volumeMedian20Samples": 20,
-      "volumeMedian20AsOf": "2026-12-07",
+      "volumeMedian20AsOf": "2026-12-08",
       "marketUpdateError": "HTTPSConnectionPool(host='mis.twse.com.tw', port=443): Read timed out. (read timeout=20)"
     },
     {
       "code": "6592B",
       "name": "和潤企業乙特",
-      "price": 94.5,
+      "price": 94.3,
       "par": 100,
-      "yield": 4.81,
-      "irr": 8.95,
+      "yield": 4.83,
+      "irr": 9.11,
       "call": true,
       "callDate": "2028-09-01",
       "callPrice": 100,
@@ -3274,10 +3274,10 @@
       "issueBaseRate": 1.4325,
       "issueRate": 4.5,
       "legacyIrr": 8.6,
-      "xirr": 8.95,
+      "xirr": 9.11,
       "xirrMethod": "除息日基準 XIRR（未公告未來除息日採最近季節性估算）",
       "cashflowCoverage": "估算（含未公告未來除息日）",
-      "callIrr": 8.95,
+      "callIrr": 9.11,
       "callIrrMethod": "首次可贖回情境 IRR：除息日股息 + 贖回本金，Actual/365；距可贖回日過短時不顯示年化值",
       "issueDate": "2023-09-01",
       "firstCallDate": "2028-09-01",
@@ -3290,22 +3290,18 @@
       "xirrStatus": "estimated",
       "xirrCashflowCount": 3,
       "market": "tse",
-      "quoteDate": "20261207",
+      "quoteDate": "20261208",
       "quoteTime": "13:30:00",
-      "previousClose": 94.5,
-      "open": 93.9,
-      "high": 94.4,
-      "low": 93.9,
-      "volume": 4.0,
+      "previousClose": 94.4,
+      "open": 94.0,
+      "high": 94.3,
+      "low": 94.0,
+      "volume": 21.0,
       "lastPriceBeforeUpdate": 94.5,
-      "changePct": 0.0,
-      "marketUpdatedAt": "2026-12-08T06:16:08+08:00",
+      "changePct": -0.11,
+      "marketUpdatedAt": "2026-12-09T03:06:12+08:00",
       "volumeHistoryError": "Expecting value: line 1 column 1 (char 0)",
       "volumeHistory20": [
-        {
-          "date": "2026-11-10",
-          "volume": 4.635
-        },
         {
           "date": "2026-11-11",
           "volume": 8.29
@@ -3381,20 +3377,24 @@
         {
           "date": "2026-12-07",
           "volume": 4.848
+        },
+        {
+          "date": "2026-12-08",
+          "volume": 21.0
         }
       ],
-      "volumeMedian20": 5.42,
+      "volumeMedian20": 6.04,
       "volumeMedian20Samples": 20,
-      "volumeMedian20AsOf": "2026-12-07",
+      "volumeMedian20AsOf": "2026-12-08",
       "marketUpdateError": "HTTPSConnectionPool(host='mis.twse.com.tw', port=443): Max retries exceeded with url: /stock/api/getStockInfo.jsp?ex_ch=tse_6592B.tw&json=1&delay=0 (Caused by ConnectTimeoutError(<HTTPSConnection(host='mis.twse.com.tw', port=443) at 0x7f301"
     },
     {
       "code": "6958A",
       "name": "日盛台駿甲特",
-      "price": 20.0,
+      "price": 20.45,
       "par": 25,
-      "yield": 6.35,
-      "irr": 11.67,
+      "yield": 6.21,
+      "irr": 11.0,
       "call": true,
       "callDate": "2031-01-07",
       "callPrice": 25,
@@ -3414,10 +3414,10 @@
       "issueBaseRate": 1.689,
       "issueRate": 5.2,
       "legacyIrr": 13.2,
-      "xirr": 11.67,
+      "xirr": 11.0,
       "xirrMethod": "除息日基準 XIRR（未公告未來除息日採最近季節性估算）",
       "cashflowCoverage": "估算（含未公告未來除息日）",
-      "callIrr": 11.67,
+      "callIrr": 11.0,
       "callIrrMethod": "首次可贖回情境 IRR：除息日股息 + 贖回本金，Actual/365；距可贖回日過短時不顯示年化值",
       "issueDate": "2026-01-07",
       "firstCallDate": "2031-01-07",
@@ -3430,22 +3430,18 @@
       "xirrStatus": "estimated",
       "xirrCashflowCount": 5,
       "market": "tse",
-      "quoteDate": "20261207",
+      "quoteDate": "20261208",
       "quoteTime": "13:30:00",
-      "previousClose": 20.0,
-      "open": 19.8,
-      "high": 20.45,
-      "low": 19.7,
-      "volume": 6.0,
+      "previousClose": 20.45,
+      "open": 20.3,
+      "high": 20.3,
+      "low": 20.3,
+      "volume": 1.0,
       "lastPriceBeforeUpdate": 20.0,
       "changePct": 0.0,
-      "marketUpdatedAt": "2026-12-08T06:16:08+08:00",
+      "marketUpdatedAt": "2026-12-09T03:06:12+08:00",
       "volumeHistoryError": "Expecting value: line 1 column 1 (char 0)",
       "volumeHistory20": [
-        {
-          "date": "2026-11-10",
-          "volume": 0.0
-        },
         {
           "date": "2026-11-11",
           "volume": 0.0
@@ -3521,20 +3517,24 @@
         {
           "date": "2026-12-07",
           "volume": 6.0
+        },
+        {
+          "date": "2026-12-08",
+          "volume": 1.0
         }
       ],
       "volumeMedian20": 2.0,
       "volumeMedian20Samples": 20,
-      "volumeMedian20AsOf": "2026-12-07",
+      "volumeMedian20AsOf": "2026-12-08",
       "marketUpdateError": "HTTPSConnectionPool(host='mis.twse.com.tw', port=443): Max retries exceeded with url: /stock/api/getStockInfo.jsp?ex_ch=tse_6958A.tw&json=1&delay=0 (Caused by ConnectTimeoutError(<HTTPSConnection(host='mis.twse.com.tw', port=443) at 0x7f301"
     },
     {
       "code": "8112A",
       "name": "至上甲特",
-      "price": 45.5,
+      "price": 45.35,
       "par": 45,
-      "yield": 4.44,
-      "irr": -4.43,
+      "yield": 4.45,
+      "irr": -3.16,
       "call": true,
       "callDate": "2027-03-07",
       "callPrice": 45,
@@ -3554,10 +3554,10 @@
       "issueBaseRate": 0.87,
       "issueRate": 4.5,
       "legacyIrr": 8.9,
-      "xirr": -4.43,
+      "xirr": -3.16,
       "xirrMethod": "除息日基準 XIRR（未公告未來除息日採最近季節性估算）",
       "cashflowCoverage": "官方除息日覆蓋",
-      "callIrr": -4.43,
+      "callIrr": -3.16,
       "callIrrMethod": "首次可贖回情境 IRR：除息日股息 + 贖回本金，Actual/365；距可贖回日過短時不顯示年化值",
       "issueDate": "2022-03-07",
       "firstCallDate": "2027-03-07",
@@ -3570,22 +3570,18 @@
       "xirrStatus": "official-dates",
       "xirrCashflowCount": 1,
       "market": "tse",
-      "quoteDate": "20261207",
+      "quoteDate": "20261208",
       "quoteTime": "13:30:00",
-      "previousClose": 45.5,
-      "open": 45.5,
-      "high": 45.5,
-      "low": 45.35,
-      "volume": 3.0,
+      "previousClose": 45.35,
+      "open": null,
+      "high": null,
+      "low": null,
+      "volume": 0.0,
       "lastPriceBeforeUpdate": 45.5,
       "changePct": 0.0,
-      "marketUpdatedAt": "2026-12-08T06:16:08+08:00",
+      "marketUpdatedAt": "2026-12-09T03:06:12+08:00",
       "volumeHistoryError": "Expecting value: line 1 column 1 (char 0)",
       "volumeHistory20": [
-        {
-          "date": "2026-11-10",
-          "volume": 39.824
-        },
         {
           "date": "2026-11-11",
           "volume": 13.366
@@ -3661,19 +3657,23 @@
         {
           "date": "2026-12-07",
           "volume": 3.356
+        },
+        {
+          "date": "2026-12-08",
+          "volume": 0
         }
       ],
-      "volumeMedian20": 13.71,
+      "volumeMedian20": 12.84,
       "volumeMedian20Samples": 20,
-      "volumeMedian20AsOf": "2026-12-07",
+      "volumeMedian20AsOf": "2026-12-08",
       "marketUpdateError": "HTTPSConnectionPool(host='mis.twse.com.tw', port=443): Max retries exceeded with url: /stock/api/getStockInfo.jsp?ex_ch=tse_8112A.tw&json=1&delay=0 (Caused by ConnectTimeoutError(<HTTPSConnection(host='mis.twse.com.tw', port=443) at 0x7f301"
     },
     {
       "code": "8349A",
       "name": "恒耀國際甲特",
-      "price": 44.6,
+      "price": 44.3,
       "par": 50,
-      "yield": 4.98,
+      "yield": 5.01,
       "irr": null,
       "call": true,
       "callDate": "2025-02-19",
@@ -3693,7 +3693,7 @@
       "resetCycleYears": 5,
       "issueBaseRate": 0.72875,
       "issueRate": 3.8,
-      "xirr": 8.32,
+      "xirr": 8.58,
       "xirrMethod": "續存至下一重設日情境 XIRR（終值以贖回價/面額作比較假設）",
       "cashflowCoverage": "估算（含未公告未來除息日）",
       "callIrr": null,
@@ -3709,22 +3709,18 @@
       "xirrStatus": "estimated",
       "xirrCashflowCount": 4,
       "market": "otc",
-      "quoteDate": "20261207",
+      "quoteDate": "20261208",
       "quoteTime": "13:30:00",
-      "previousClose": 44.6,
-      "open": 44.4,
-      "high": 44.4,
-      "low": 44.3,
-      "volume": 6.0,
+      "previousClose": 44.3,
+      "open": null,
+      "high": null,
+      "low": null,
+      "volume": 0.0,
       "lastPriceBeforeUpdate": 44.6,
       "changePct": 0.0,
-      "marketUpdatedAt": "2026-12-08T06:16:08+08:00",
-      "volumeHistoryError": "520 Server Error: <none> for url: https://www.tpex.org.tw/errors",
+      "marketUpdatedAt": "2026-12-09T03:06:12+08:00",
+      "volumeHistoryError": "Expecting value: line 1 column 1 (char 0)",
       "volumeHistory20": [
-        {
-          "date": "2026-11-09",
-          "volume": 8.0
-        },
         {
           "date": "2026-11-10",
           "volume": 7.0
@@ -3800,11 +3796,15 @@
         {
           "date": "2026-12-07",
           "volume": 6.0
+        },
+        {
+          "date": "2026-12-08",
+          "volume": 0
         }
       ],
-      "volumeMedian20": 2.5,
+      "volumeMedian20": 2.0,
       "volumeMedian20Samples": 20,
-      "volumeMedian20AsOf": "2026-12-07",
+      "volumeMedian20AsOf": "2026-12-08",
       "marketUpdateError": "HTTPSConnectionPool(host='mis.twse.com.tw', port=443): Max retries exceeded with url: /stock/api/getStockInfo.jsp?ex_ch=tse_8349A.tw&json=1&delay=0 (Caused by ConnectTimeoutError(<HTTPSConnection(host='mis.twse.com.tw', port=443) at 0x7f301"
     },
     {
@@ -3832,7 +3832,7 @@
       "resetCycleYears": 5,
       "issueBaseRate": 0.93875,
       "issueRate": 4.0,
-      "xirr": 6.81,
+      "xirr": 6.82,
       "xirrMethod": "續存至下一重設日情境 XIRR（終值以贖回價/面額作比較假設）",
       "cashflowCoverage": "估算（含未公告未來除息日）",
       "callIrr": null,
@@ -3848,7 +3848,7 @@
       "xirrStatus": "estimated",
       "xirrCashflowCount": 3,
       "market": "tse",
-      "quoteDate": "20261207",
+      "quoteDate": "20261208",
       "quoteTime": "13:30:00",
       "previousClose": 48.05,
       "open": null,
@@ -3857,13 +3857,9 @@
       "volume": 0.0,
       "lastPriceBeforeUpdate": 48.05,
       "changePct": 0.0,
-      "marketUpdatedAt": "2026-12-08T06:16:08+08:00",
+      "marketUpdatedAt": "2026-12-09T03:06:12+08:00",
       "volumeHistoryError": "Expecting value: line 1 column 1 (char 0)",
       "volumeHistory20": [
-        {
-          "date": "2026-11-10",
-          "volume": 4.0
-        },
         {
           "date": "2026-11-11",
           "volume": 1.0
@@ -3939,11 +3935,15 @@
         {
           "date": "2026-12-07",
           "volume": 0.104
+        },
+        {
+          "date": "2026-12-08",
+          "volume": 0
         }
       ],
-      "volumeMedian20": 4.26,
+      "volumeMedian20": 3.85,
       "volumeMedian20Samples": 20,
-      "volumeMedian20AsOf": "2026-12-07",
+      "volumeMedian20AsOf": "2026-12-08",
       "marketUpdateError": "HTTPSConnectionPool(host='mis.twse.com.tw', port=443): Max retries exceeded with url: /stock/api/getStockInfo.jsp?ex_ch=tse_9941A.tw&json=1&delay=0 (Caused by ConnectTimeoutError(<HTTPSConnection(host='mis.twse.com.tw', port=443) at 0x7f301"
     }
   ],
@@ -3966,7 +3966,7 @@
     "綜合評分",
     "完整排序功能"
   ],
-  "marketUpdatedAt": "2026-12-08T06:16:08+08:00",
+  "marketUpdatedAt": "2026-12-09T03:06:12+08:00",
   "marketUpdateSuccessCount": 27,
   "marketUpdateFailCodes": [
     "1522A",
