@@ -1,6 +1,6 @@
 {
   "version": "1.5.9",
-  "marketDataAsOf": "2026-12-22",
+  "marketDataAsOf": "2026-12-23",
   "generatedAt": "2026-09-12",
   "sourceLabel": "市場資料自動更新｜發行條件依公開資料核對",
   "sourceUrl": "https://openapi.twse.com.tw/",
@@ -32,7 +32,7 @@
       "resetCycleYears": 5,
       "issueBaseRate": 0.9375,
       "issueRate": 3.5,
-      "xirr": 13.24,
+      "xirr": 13.26,
       "xirrMethod": "續存至下一重設日情境 XIRR（終值以贖回價/面額作比較假設）",
       "cashflowCoverage": "估算（含未公告未來除息日）",
       "callIrr": null,
@@ -57,7 +57,7 @@
       "volume": 2.0,
       "lastPriceBeforeUpdate": 42.7,
       "changePct": 0.0,
-      "marketUpdatedAt": "2026-12-22T22:38:50+08:00",
+      "marketUpdatedAt": "2026-12-23T00:18:04+08:00",
       "volumeHistory20": [
         {
           "date": "2026-11-25",
@@ -191,7 +191,7 @@
       "volume": 0.0,
       "lastPriceBeforeUpdate": 20.0,
       "changePct": 0.0,
-      "marketUpdatedAt": "2026-12-22T22:38:50+08:00",
+      "marketUpdatedAt": "2026-12-23T00:18:04+08:00",
       "volumeHistory20": [
         {
           "date": "2026-11-25",
@@ -330,7 +330,7 @@
       "volume": 19.0,
       "lastPriceBeforeUpdate": 51.2,
       "changePct": 0.59,
-      "marketUpdatedAt": "2026-12-22T22:38:50+08:00",
+      "marketUpdatedAt": "2026-12-23T00:18:04+08:00",
       "volumeHistory20": [
         {
           "date": "2026-09-01",
@@ -465,9 +465,9 @@
       "high": null,
       "low": null,
       "volume": 0.0,
-      "lastPriceBeforeUpdate": 36.7,
+      "lastPriceBeforeUpdate": 36.85,
       "changePct": 0.0,
-      "marketUpdatedAt": "2026-12-22T22:38:50+08:00",
+      "marketUpdatedAt": "2026-12-23T00:18:04+08:00",
       "volumeHistory20": [
         {
           "date": "2026-11-25",
@@ -606,7 +606,7 @@
       "volume": 0.0,
       "lastPriceBeforeUpdate": 36.4,
       "changePct": 0.0,
-      "marketUpdatedAt": "2026-12-22T22:38:50+08:00",
+      "marketUpdatedAt": "2026-12-23T00:18:04+08:00",
       "volumeHistory20": [
         {
           "date": "2026-11-25",
@@ -720,7 +720,7 @@
       "resetCycleYears": 5.5,
       "issueBaseRate": 0.609,
       "issueRate": 3.1,
-      "xirr": 5.28,
+      "xirr": 5.29,
       "xirrMethod": "續存至下一重設日情境 XIRR（終值以贖回價/面額作比較假設）",
       "cashflowCoverage": "估算（含未公告未來除息日）",
       "callIrr": null,
@@ -743,9 +743,9 @@
       "high": 23.4,
       "low": 23.0,
       "volume": 13.0,
-      "lastPriceBeforeUpdate": 23.1,
+      "lastPriceBeforeUpdate": 23.0,
       "changePct": 0.0,
-      "marketUpdatedAt": "2026-12-22T22:38:50+08:00",
+      "marketUpdatedAt": "2026-12-23T00:18:04+08:00",
       "volumeHistory20": [
         {
           "date": "2026-11-25",
@@ -882,9 +882,9 @@
       "high": 51.9,
       "low": 51.6,
       "volume": 32.0,
-      "lastPriceBeforeUpdate": 51.8,
+      "lastPriceBeforeUpdate": 51.9,
       "changePct": 0.0,
-      "marketUpdatedAt": "2026-12-22T22:38:50+08:00",
+      "marketUpdatedAt": "2026-12-23T00:18:04+08:00",
       "volumeHistory20": [
         {
           "date": "2026-11-25",
@@ -999,7 +999,7 @@
       "div": 2.72,
       "note": "市場價格由 TWSE/TPEx 自動更新；發行與重設條款以公開說明書、重大訊息與交易所公告核對。",
       "issueBaseRate": 0.885,
-      "xirr": 3.63,
+      "xirr": 3.64,
       "xirrMethod": "續存至下一重設日情境 XIRR（終值以贖回價/面額作比較假設）",
       "cashflowCoverage": "估算（含未公告未來除息日）",
       "callIrr": null,
@@ -1023,7 +1023,7 @@
       "volume": 21.0,
       "lastPriceBeforeUpdate": 61.0,
       "changePct": 0.0,
-      "marketUpdatedAt": "2026-12-22T22:38:50+08:00",
+      "marketUpdatedAt": "2026-12-23T00:18:04+08:00",
       "volumeHistory20": [
         {
           "date": "2026-11-25",
@@ -1160,9 +1160,9 @@
       "high": 60.4,
       "low": 60.2,
       "volume": 75.0,
-      "lastPriceBeforeUpdate": 60.2,
+      "lastPriceBeforeUpdate": 60.4,
       "changePct": 0.17,
-      "marketUpdatedAt": "2026-12-22T22:38:50+08:00",
+      "marketUpdatedAt": "2026-12-23T00:18:04+08:00",
       "volumeHistory20": [
         {
           "date": "2026-11-25",
@@ -1257,7 +1257,7 @@
       "price": 50.7,
       "par": 60,
       "yield": 3.55,
-      "irr": 13.45,
+      "irr": 13.47,
       "call": true,
       "callDate": "2028-10-26",
       "callPrice": 60,
@@ -1278,10 +1278,10 @@
       "note": "市場價格由 TWSE/TPEx 自動更新；發行與重設條款以公開說明書、重大訊息與交易所公告核對。",
       "issueBaseRate": 0.6538,
       "legacyIrr": 11.3,
-      "xirr": 13.45,
+      "xirr": 13.47,
       "xirrMethod": "除息日基準 XIRR（未公告未來除息日採最近季節性估算）",
       "cashflowCoverage": "估算（含未公告未來除息日）",
-      "callIrr": 13.45,
+      "callIrr": 13.47,
       "callIrrMethod": "首次可贖回情境 IRR：除息日股息 + 贖回本金，Actual/365；距可贖回日過短時不顯示年化值",
       "firstCallDate": "2028-10-26",
       "nextResetDate": "2028-10-26",
@@ -1300,9 +1300,9 @@
       "high": 50.7,
       "low": 50.6,
       "volume": 19.0,
-      "lastPriceBeforeUpdate": 50.8,
+      "lastPriceBeforeUpdate": 50.7,
       "changePct": 0.0,
-      "marketUpdatedAt": "2026-12-22T22:38:50+08:00",
+      "marketUpdatedAt": "2026-12-23T00:18:04+08:00",
       "volumeHistory20": [
         {
           "date": "2026-11-25",
@@ -1417,7 +1417,7 @@
       "formulaSource": "國泰金甲特發行條件／重設公告",
       "resetCycleYears": 7,
       "issueBaseRate": 1.06,
-      "xirr": 4.43,
+      "xirr": 4.44,
       "xirrMethod": "續存至下一重設日情境 XIRR（終值以贖回價/面額作比較假設）",
       "cashflowCoverage": "估算（含未公告未來除息日）",
       "callIrr": null,
@@ -1439,9 +1439,9 @@
       "high": 59.8,
       "low": 59.7,
       "volume": 12.0,
-      "lastPriceBeforeUpdate": 59.7,
+      "lastPriceBeforeUpdate": 59.8,
       "changePct": 0.0,
-      "marketUpdatedAt": "2026-12-22T22:38:50+08:00",
+      "marketUpdatedAt": "2026-12-23T00:18:04+08:00",
       "volumeHistory20": [
         {
           "date": "2026-11-25",
@@ -1556,7 +1556,7 @@
       "formulaSource": "國泰金乙特上市公告",
       "resetCycleYears": 7,
       "issueBaseRate": 1.1675,
-      "xirr": 4.39,
+      "xirr": 4.4,
       "xirrMethod": "續存至下一重設日情境 XIRR（終值以贖回價/面額作比較假設）",
       "cashflowCoverage": "估算（含未公告未來除息日）",
       "callIrr": null,
@@ -1578,9 +1578,9 @@
       "high": 58.8,
       "low": 58.6,
       "volume": 19.0,
-      "lastPriceBeforeUpdate": 58.4,
+      "lastPriceBeforeUpdate": 58.7,
       "changePct": 0.0,
-      "marketUpdatedAt": "2026-12-22T22:38:50+08:00",
+      "marketUpdatedAt": "2026-12-23T00:18:04+08:00",
       "volumeHistory20": [
         {
           "date": "2026-11-25",
@@ -1675,7 +1675,7 @@
       "price": 8.07,
       "par": 10,
       "yield": 4.34,
-      "irr": 15.54,
+      "irr": 15.56,
       "call": true,
       "callDate": "2028-12-30",
       "callPrice": 10,
@@ -1696,10 +1696,10 @@
       "resetCycleYears": 7,
       "issueBaseRate": 0.75,
       "legacyIrr": 13.9,
-      "xirr": 15.54,
+      "xirr": 15.56,
       "xirrMethod": "除息日基準 XIRR（未公告未來除息日採最近季節性估算）",
       "cashflowCoverage": "估算（含未公告未來除息日）",
-      "callIrr": 15.54,
+      "callIrr": 15.56,
       "callIrrMethod": "首次可贖回情境 IRR：除息日股息 + 贖回本金，Actual/365；距可贖回日過短時不顯示年化值",
       "firstCallDate": "2028-12-30",
       "nextResetDate": "2028-12-30",
@@ -1718,9 +1718,9 @@
       "high": 8.08,
       "low": 8.05,
       "volume": 240.0,
-      "lastPriceBeforeUpdate": 8.08,
+      "lastPriceBeforeUpdate": 8.07,
       "changePct": -0.12,
-      "marketUpdatedAt": "2026-12-22T22:38:50+08:00",
+      "marketUpdatedAt": "2026-12-23T00:18:04+08:00",
       "volumeHistory20": [
         {
           "date": "2026-11-25",
@@ -1835,7 +1835,7 @@
       "formulaSource": "台新金永續報告／發行條件",
       "resetCycleYears": 7,
       "issueBaseRate": 1.2175,
-      "xirr": 7.3,
+      "xirr": 7.31,
       "xirrMethod": "續存至下一重設日情境 XIRR（終值以贖回價/面額作比較假設）",
       "cashflowCoverage": "估算（含未公告未來除息日）",
       "callIrr": null,
@@ -1859,7 +1859,7 @@
       "volume": 176.0,
       "lastPriceBeforeUpdate": 46.15,
       "changePct": 0.0,
-      "marketUpdatedAt": "2026-12-22T22:38:50+08:00",
+      "marketUpdatedAt": "2026-12-23T00:18:04+08:00",
       "volumeHistory20": [
         {
           "date": "2026-11-25",
@@ -1996,9 +1996,9 @@
       "high": 43.55,
       "low": 43.3,
       "volume": 55.0,
-      "lastPriceBeforeUpdate": 43.2,
+      "lastPriceBeforeUpdate": 43.3,
       "changePct": 0.0,
-      "marketUpdatedAt": "2026-12-22T22:38:50+08:00",
+      "marketUpdatedAt": "2026-12-23T00:18:04+08:00",
       "volumeHistory20": [
         {
           "date": "2026-11-25",
@@ -2137,7 +2137,7 @@
       "volume": 300.0,
       "lastPriceBeforeUpdate": 43.25,
       "changePct": 0.0,
-      "marketUpdatedAt": "2026-12-22T22:38:50+08:00",
+      "marketUpdatedAt": "2026-12-23T00:18:04+08:00",
       "volumeHistoryError": "Expecting value: line 1 column 1 (char 0)",
       "volumeHistory20": [
         {
@@ -2232,7 +2232,7 @@
       "price": 41.6,
       "par": 45,
       "yield": 4.33,
-      "irr": 18.72,
+      "irr": 18.8,
       "call": true,
       "callDate": "2027-09-01",
       "callPrice": 45,
@@ -2252,10 +2252,10 @@
       "issueBaseRate": 0.68,
       "issueRate": 4.0,
       "legacyIrr": 13.5,
-      "xirr": 18.72,
+      "xirr": 18.8,
       "xirrMethod": "除息日基準 XIRR（未公告未來除息日採最近季節性估算）",
       "cashflowCoverage": "估算（含未公告未來除息日）",
-      "callIrr": 18.72,
+      "callIrr": 18.8,
       "callIrrMethod": "首次可贖回情境 IRR：除息日股息 + 贖回本金，Actual/365；距可贖回日過短時不顯示年化值",
       "issueDate": "2025-07-24",
       "firstCallDate": "2027-09-01",
@@ -2275,9 +2275,9 @@
       "high": 41.7,
       "low": 41.6,
       "volume": 143.0,
-      "lastPriceBeforeUpdate": 41.5,
+      "lastPriceBeforeUpdate": 41.6,
       "changePct": 0.24,
-      "marketUpdatedAt": "2026-12-22T22:38:50+08:00",
+      "marketUpdatedAt": "2026-12-23T00:18:04+08:00",
       "volumeHistoryError": "Expecting value: line 1 column 1 (char 0)",
       "volumeHistory20": [
         {
@@ -2413,9 +2413,9 @@
       "high": 9.66,
       "low": 9.65,
       "volume": 422.0,
-      "lastPriceBeforeUpdate": 9.65,
+      "lastPriceBeforeUpdate": 9.66,
       "changePct": 0.1,
-      "marketUpdatedAt": "2026-12-22T22:38:50+08:00",
+      "marketUpdatedAt": "2026-12-23T00:18:04+08:00",
       "volumeHistoryError": "Expecting value: line 1 column 1 (char 0)",
       "volumeHistory20": [
         {
@@ -2554,7 +2554,7 @@
       "volume": 0.0,
       "lastPriceBeforeUpdate": 61.8,
       "changePct": 0.0,
-      "marketUpdatedAt": "2026-12-22T22:38:50+08:00",
+      "marketUpdatedAt": "2026-12-23T00:18:04+08:00",
       "volumeHistoryError": "Expecting value: line 1 column 1 (char 0)",
       "volumeHistory20": [
         {
@@ -2691,9 +2691,9 @@
       "high": 60.2,
       "low": 60.2,
       "volume": 1.0,
-      "lastPriceBeforeUpdate": 59.9,
+      "lastPriceBeforeUpdate": 60.0,
       "changePct": 0.0,
-      "marketUpdatedAt": "2026-12-22T22:38:50+08:00",
+      "marketUpdatedAt": "2026-12-23T00:18:04+08:00",
       "volumeHistoryError": "Expecting value: line 1 column 1 (char 0)",
       "volumeHistory20": [
         {
@@ -2788,7 +2788,7 @@
       "price": 11.55,
       "par": 12,
       "yield": 4.68,
-      "irr": 5.55,
+      "irr": 5.56,
       "call": true,
       "callDate": "2030-03-26",
       "callPrice": 12,
@@ -2809,10 +2809,10 @@
       "issueBaseRate": 1.7325,
       "issueRate": 4.5,
       "legacyIrr": 6.6,
-      "xirr": 5.55,
+      "xirr": 5.56,
       "xirrMethod": "除息日基準 XIRR（未公告未來除息日採最近季節性估算）",
       "cashflowCoverage": "估算（含未公告未來除息日）",
-      "callIrr": 5.55,
+      "callIrr": 5.56,
       "callIrrMethod": "首次可贖回情境 IRR：除息日股息 + 贖回本金，Actual/365；距可贖回日過短時不顯示年化值",
       "issueDate": "2024-09-25",
       "firstCallDate": "2030-03-26",
@@ -2832,9 +2832,9 @@
       "high": null,
       "low": null,
       "volume": 0.0,
-      "lastPriceBeforeUpdate": 11.5,
+      "lastPriceBeforeUpdate": 11.55,
       "changePct": 0.0,
-      "marketUpdatedAt": "2026-12-22T22:38:50+08:00",
+      "marketUpdatedAt": "2026-12-23T00:18:04+08:00",
       "volumeHistoryError": "Expecting value: line 1 column 1 (char 0)",
       "volumeHistory20": [
         {
@@ -2963,7 +2963,7 @@
       "callIrrMethod": "已進入可隨時贖回期間，無單一未來贖回日，不硬算單一 YTC",
       "xirrStatus": "estimated",
       "xirrCashflowCount": 5,
-      "marketUpdatedAt": "2026-12-22T22:38:50+08:00",
+      "marketUpdatedAt": "2026-12-23T00:18:04+08:00",
       "volumeHistoryError": "Expecting value: line 1 column 1 (char 0)",
       "volumeMedian20": null,
       "volumeMedian20Samples": 0,
@@ -3017,9 +3017,9 @@
       "high": 98.7,
       "low": 98.4,
       "volume": 25.0,
-      "lastPriceBeforeUpdate": 98.4,
+      "lastPriceBeforeUpdate": 98.7,
       "changePct": 0.3,
-      "marketUpdatedAt": "2026-12-22T22:38:50+08:00",
+      "marketUpdatedAt": "2026-12-23T00:18:04+08:00",
       "volumeHistoryError": "Expecting value: line 1 column 1 (char 0)",
       "volumeHistory20": [
         {
@@ -3114,7 +3114,7 @@
       "price": 96.5,
       "par": 100,
       "yield": 4.34,
-      "irr": 10.74,
+      "irr": 10.78,
       "call": true,
       "callDate": "2027-09-26",
       "callPrice": 100,
@@ -3135,10 +3135,10 @@
       "resetCycleYears": 5,
       "issueBaseRate": 1.1175,
       "legacyIrr": 10.8,
-      "xirr": 10.74,
+      "xirr": 10.78,
       "xirrMethod": "除息日基準 XIRR（未公告未來除息日採最近季節性估算）",
       "cashflowCoverage": "估算（含未公告未來除息日）",
-      "callIrr": 10.74,
+      "callIrr": 10.78,
       "callIrrMethod": "首次可贖回情境 IRR：除息日股息 + 贖回本金，Actual/365；距可贖回日過短時不顯示年化值",
       "firstCallDate": "2027-09-26",
       "nextResetDate": "2027-09-26",
@@ -3159,7 +3159,7 @@
       "volume": 3.0,
       "lastPriceBeforeUpdate": 96.5,
       "changePct": 0.0,
-      "marketUpdatedAt": "2026-12-22T22:38:50+08:00",
+      "marketUpdatedAt": "2026-12-23T00:18:04+08:00",
       "volumeHistoryError": "Expecting value: line 1 column 1 (char 0)",
       "volumeHistory20": [
         {
@@ -3254,7 +3254,7 @@
       "price": 93.8,
       "par": 100,
       "yield": 4.85,
-      "irr": 9.67,
+      "irr": 9.69,
       "call": true,
       "callDate": "2028-09-01",
       "callPrice": 100,
@@ -3274,10 +3274,10 @@
       "issueBaseRate": 1.4325,
       "issueRate": 4.5,
       "legacyIrr": 8.6,
-      "xirr": 9.67,
+      "xirr": 9.69,
       "xirrMethod": "除息日基準 XIRR（未公告未來除息日採最近季節性估算）",
       "cashflowCoverage": "估算（含未公告未來除息日）",
-      "callIrr": 9.67,
+      "callIrr": 9.69,
       "callIrrMethod": "首次可贖回情境 IRR：除息日股息 + 贖回本金，Actual/365；距可贖回日過短時不顯示年化值",
       "issueDate": "2023-09-01",
       "firstCallDate": "2028-09-01",
@@ -3297,9 +3297,9 @@
       "high": 94.0,
       "low": 93.6,
       "volume": 5.0,
-      "lastPriceBeforeUpdate": 93.7,
+      "lastPriceBeforeUpdate": 93.8,
       "changePct": 0.0,
-      "marketUpdatedAt": "2026-12-22T22:38:50+08:00",
+      "marketUpdatedAt": "2026-12-23T00:18:04+08:00",
       "volumeHistoryError": "Expecting value: line 1 column 1 (char 0)",
       "volumeHistory20": [
         {
@@ -3394,7 +3394,7 @@
       "price": 20.3,
       "par": 25,
       "yield": 6.26,
-      "irr": 11.34,
+      "irr": 11.35,
       "call": true,
       "callDate": "2031-01-07",
       "callPrice": 25,
@@ -3414,10 +3414,10 @@
       "issueBaseRate": 1.689,
       "issueRate": 5.2,
       "legacyIrr": 13.2,
-      "xirr": 11.34,
+      "xirr": 11.35,
       "xirrMethod": "除息日基準 XIRR（未公告未來除息日採最近季節性估算）",
       "cashflowCoverage": "估算（含未公告未來除息日）",
-      "callIrr": 11.34,
+      "callIrr": 11.35,
       "callIrrMethod": "首次可贖回情境 IRR：除息日股息 + 贖回本金，Actual/365；距可贖回日過短時不顯示年化值",
       "issueDate": "2026-01-07",
       "firstCallDate": "2031-01-07",
@@ -3437,9 +3437,9 @@
       "high": 20.0,
       "low": 20.0,
       "volume": 4.0,
-      "lastPriceBeforeUpdate": 19.8,
+      "lastPriceBeforeUpdate": 20.3,
       "changePct": 0.0,
-      "marketUpdatedAt": "2026-12-22T22:38:50+08:00",
+      "marketUpdatedAt": "2026-12-23T00:18:04+08:00",
       "volumeHistoryError": "Expecting value: line 1 column 1 (char 0)",
       "volumeHistory20": [
         {
@@ -3534,7 +3534,7 @@
       "price": 45.6,
       "par": 45,
       "yield": 4.43,
-      "irr": -6.24,
+      "irr": -6.32,
       "call": true,
       "callDate": "2027-03-07",
       "callPrice": 45,
@@ -3554,10 +3554,10 @@
       "issueBaseRate": 0.87,
       "issueRate": 4.5,
       "legacyIrr": 8.9,
-      "xirr": -6.24,
+      "xirr": -6.32,
       "xirrMethod": "除息日基準 XIRR（未公告未來除息日採最近季節性估算）",
       "cashflowCoverage": "官方除息日覆蓋",
-      "callIrr": -6.24,
+      "callIrr": -6.32,
       "callIrrMethod": "首次可贖回情境 IRR：除息日股息 + 贖回本金，Actual/365；距可贖回日過短時不顯示年化值",
       "issueDate": "2022-03-07",
       "firstCallDate": "2027-03-07",
@@ -3577,9 +3577,9 @@
       "high": 45.65,
       "low": 45.65,
       "volume": 7.0,
-      "lastPriceBeforeUpdate": 45.65,
+      "lastPriceBeforeUpdate": 45.6,
       "changePct": 0.0,
-      "marketUpdatedAt": "2026-12-22T22:38:50+08:00",
+      "marketUpdatedAt": "2026-12-23T00:18:04+08:00",
       "volumeHistoryError": "Expecting value: line 1 column 1 (char 0)",
       "volumeHistory20": [
         {
@@ -3693,7 +3693,7 @@
       "resetCycleYears": 5,
       "issueBaseRate": 0.72875,
       "issueRate": 3.8,
-      "xirr": 8.69,
+      "xirr": 8.7,
       "xirrMethod": "續存至下一重設日情境 XIRR（終值以贖回價/面額作比較假設）",
       "cashflowCoverage": "估算（含未公告未來除息日）",
       "callIrr": null,
@@ -3718,7 +3718,7 @@
       "volume": 4.0,
       "lastPriceBeforeUpdate": 44.3,
       "changePct": 0.0,
-      "marketUpdatedAt": "2026-12-22T22:38:50+08:00",
+      "marketUpdatedAt": "2026-12-23T00:18:04+08:00",
       "volumeHistoryError": "Expecting value: line 1 column 1 (char 0)",
       "volumeHistory20": [
         {
@@ -3832,7 +3832,7 @@
       "resetCycleYears": 5,
       "issueBaseRate": 0.93875,
       "issueRate": 4.0,
-      "xirr": 7.54,
+      "xirr": 7.55,
       "xirrMethod": "續存至下一重設日情境 XIRR（終值以贖回價/面額作比較假設）",
       "cashflowCoverage": "估算（含未公告未來除息日）",
       "callIrr": null,
@@ -3855,9 +3855,9 @@
       "high": null,
       "low": null,
       "volume": 0.0,
-      "lastPriceBeforeUpdate": 47.55,
+      "lastPriceBeforeUpdate": 47.6,
       "changePct": 0.0,
-      "marketUpdatedAt": "2026-12-22T22:38:50+08:00",
+      "marketUpdatedAt": "2026-12-23T00:18:04+08:00",
       "volumeHistoryError": "Expecting value: line 1 column 1 (char 0)",
       "volumeHistory20": [
         {
@@ -3938,7 +3938,7 @@
         },
         {
           "date": "2026-12-22",
-          "volume": 0.0
+          "volume": 0
         }
       ],
       "volumeMedian20": 3.23,
@@ -3966,7 +3966,7 @@
     "綜合評分",
     "完整排序功能"
   ],
-  "marketUpdatedAt": "2026-12-22T22:38:50+08:00",
+  "marketUpdatedAt": "2026-12-23T00:18:04+08:00",
   "marketUpdateSuccessCount": 27,
   "marketUpdateFailCodes": [
     "1522A",
