@@ -2,19 +2,19 @@
   "status": "ok",
   "source": "https://cbonds.com/indexes/219623/",
   "source_label": "IRS TWD (Quarterly Money vs 3M TAIBOR)",
-  "asof": "2026-12-21",
-  "updated_at": "2026-12-22T03:51:01+08:00",
+  "asof": "2026-12-22",
+  "updated_at": "2026-12-23T01:35:53+08:00",
   "rates": {
     "6M": 1.835,
-    "1Y": 1.8883,
-    "2Y": 1.955,
-    "3Y": 2.0167,
-    "4Y": 2.0875,
-    "5Y": 2.1609,
-    "7Y": 2.3017,
-    "10Y": 2.5625,
-    "12Y": 2.685,
-    "15Y": 2.8475
+    "1Y": 1.8875,
+    "2Y": 1.9392,
+    "3Y": 2.01,
+    "4Y": 2.075,
+    "5Y": 2.13,
+    "7Y": 2.265,
+    "10Y": 2.5283,
+    "12Y": 2.6575,
+    "15Y": 2.8125
   },
   "note": "Automatically refreshed by GitHub Actions."
 }
