@@ -1,9 +1,9 @@
 {
-  "status": "ok",
+  "status": "stale",
   "source": "https://cbonds.com/indexes/219623/",
   "source_label": "IRS TWD (Quarterly Money vs 3M TAIBOR)",
   "asof": "2026-12-30",
-  "updated_at": "2026-12-31T01:46:20+08:00",
+  "updated_at": "2027-01-01T01:57:23+08:00",
   "rates": {
     "6M": 1.84,
     "1Y": 1.89,
@@ -16,5 +16,6 @@
     "12Y": 2.7363,
     "15Y": 2.9038
   },
-  "note": "Automatically refreshed by GitHub Actions."
+  "note": "Automatically refreshed by GitHub Actions.",
+  "last_error": "403 Client Error: Forbidden for url: https://cbonds.com/indexes/219623/"
 }
